@@ -1,3 +1,35 @@
+import json
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from urllib.parse import urlsplit, urljoin
+
+URL = (
+    "https://wcf.tourinsoft.com/Syndication/3.0/cdt44/"
+    "fe1d0351-e715-4163-8710-898a74aca525/"
+    "Objects?$expand=MoyenCommunications"
+)
+NS = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "m": "http://schemas.microsoft.com/ado/2007/08/dataservices/metadata",
+    "d": "http://schemas.microsoft.com/ado/2007/08/dataservices",
+}
+
+
+def field(properties, name):
+    if properties is None:
+        return ""
+    element = properties.find(f"d:{name}", NS)
+    return (element.text or "").strip() if element is not None else ""
+
+
+def contacts(entry):
+    telephones = {}
+    site = ""
+    for link in entry.findall("atom:link", NS):
+        if link.get("title") != "MoyenCommunications":
+            continue
+        for contact in link.findall("m:inline/atom:feed/atom:entry", NS):
             props = contact.find("atom:content/m:properties", NS)
             if props is None:
                 continue
@@ -126,3 +158,10 @@ def main():
     print(json.dumps(rapport, ensure_ascii=False, indent=2))
     write_json("rapport_controle.json", rapport)
     if not features:
+        raise RuntimeError("Aucun établissement géolocalisé : GeoJSON conservé.")
+    write_json("la_gourde.geojson", {"type": "FeatureCollection", "features": features})
+    print(f"{len(features)} établissements exportés")
+
+
+if __name__ == "__main__":
+    main()

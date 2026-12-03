@@ -1,7 +1,18 @@
 {
   "pages_recuperees": 1,
-  "offres_recuperees": 189,
+  "offres_recuperees": 190,
   "offres_exportables": 189,
-  "offres_exclues": 0,
-  "exclusions": []
+  "offres_exclues": 1,
+  "exclusions": [
+    {
+      "nom": "LE BONHEUR CHOCOLAT",
+      "id_tourinsoft": "DEGDLEBONHEURCHOCOLAT",
+      "commune": "SAINT-BREVIN-LES-PINS",
+      "latitude": "",
+      "longitude": "",
+      "motifs": [
+        "Coordonnées GPS manquantes"
+      ]
+    }
+  ]
 }

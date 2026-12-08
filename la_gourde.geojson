@@ -3521,22 +3521,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.1833011,
-          47.3623606
+          -1.1836774,
+          47.362586
         ]
       },
       "properties": {
         "name": "La Charbo",
-        "adresse": "La Charbonnière",
+        "adresse": "9004 chemin de la charbonnière",
         "commune": "ANCENIS-SAINT-GEREON",
         "code_postal": "44150",
         "id_tourinsoft": "RESPDL044V511IJ5",
-        "latitude": 47.3623606,
-        "longitude": -1.1833011,
+        "latitude": 47.362586,
+        "longitude": -1.1836774,
         "telephone": "02 51 14 16 22",
         "site_internet": "https://www.la-charbo.fr/",
         "lien_site": "🌐 [[https://www.la-charbo.fr/|Site internet]]",
-        "lien_itineraire": "➡️ [[https://www.google.com/maps/dir/?api=1&destination=47.3623606%2C-1.1833011|M'y rendre]]"
+        "lien_itineraire": "➡️ [[https://www.google.com/maps/dir/?api=1&destination=47.362586%2C-1.1836774|M'y rendre]]"
       }
     },
     {

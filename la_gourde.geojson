@@ -574,6 +574,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.16605,
+          47.24684
+        ]
+      },
+      "properties": {
+        "name": "LE BONHEUR CHOCOLAT",
+        "adresse": "8 Rue du Général de Gaulle",
+        "commune": "SAINT-BREVIN-LES-PINS",
+        "code_postal": "44250",
+        "id_tourinsoft": "DEGDLEBONHEURCHOCOLAT",
+        "latitude": 47.24684,
+        "longitude": -2.16605,
+        "telephone": "09 81 94 53 99",
+        "site_internet": "https://www.facebook.com/search/top?q=le%20bonheur%20chocolat",
+        "lien_site": "🌐 [[https://www.facebook.com/search/top?q=le%20bonheur%20chocolat|Site internet]]",
+        "lien_itineraire": "➡️ [[https://www.google.com/maps/dir/?api=1&destination=47.24684%2C-2.16605|M'y rendre]]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.348572,
           47.3253125
         ]
